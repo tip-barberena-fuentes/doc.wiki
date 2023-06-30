@@ -4,4 +4,4 @@
 </p>
 
 ## Descripción
-_Inmobiliaria Fácil_ es una aplicación orientada a las inmobiliarias que necesitan publicar sus propiedades al público y contar con las herramientas necesarias para realizar el seguimiento de las gestiones de alquiler.
+_Inmobiliaria Fácil_ es una aplicación orientada a las inmobiliarias que necesitan dar a conocer sus productos al público que, además, cuenta con las herramientas para poder realizar el seguimiento de las gestiones de alquiler, como controlar el pago de expensas y servicios, enviar mails con el estado del pago de los mismos y ver la información relevante del negocio a través de un reporte.
