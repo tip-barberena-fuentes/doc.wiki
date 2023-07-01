@@ -1,6 +1,6 @@
 # Casos de uso
 ## Diagrama
-![imagen](https://github.com/tip-barberena-fuentes/doc/assets/70177158/5e2641e0-5ec1-4849-a003-fd1412cdef6e)
+![imagen](https://github.com/tip-barberena-fuentes/doc/assets/70177158/d6ad1167-68f4-409a-ad72-0d83626bd79e)
 ## Detalle
 ### Un **usuario** puede realizar una búsqueda de propiedades.
 Puede buscar y ver el detalle de las propiedades publicadas.
